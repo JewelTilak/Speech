@@ -1,0 +1,410 @@
+Q: What time does the school start?
+A: The school starts at 8:00 AM.
+
+Q: What time does the school end?
+A: The school ends at 3:00 PM.
+
+Q: Who is the principal of the school?
+A: The principal is Mrs. Rakhi Mukherjee.
+
+Q: How many teachers are there?
+A: There are 45 teachers.
+
+Q: Which grades are offered?
+A: Grades 1 to 12.
+
+Q: What curriculum does the school follow?
+A: Cambridge International curriculum.
+
+Q: When do admissions open?
+A: Admissions open in March.
+
+Q: Does the school have a library?
+A: Yes, it has a library.
+
+Q: Are there computer labs?
+A: Yes, there are computer labs.
+
+Q: What sports are available?
+A: Football, basketball, cricket, athletics.
+
+Q: Is school uniform mandatory?
+A: Yes, uniforms are mandatory.
+
+Q: Does the school provide transport?
+A: Yes, buses are available.
+
+Q: Are there co-curricular activities?
+A: Yes, many activities are offered.
+
+Q: What is the school address?
+A: 123 Main Street, Pune.
+
+Q: Is the cafeteria available?
+A: Yes, there is a cafeteria.
+
+Q: Does the school have a playground?
+A: Yes, a large playground is available.
+
+Q: Are parent-teacher meetings held?
+A: Yes, twice a year.
+
+Q: Does the school have a medical room?
+A: Yes, a medical room is available.
+
+Q: What languages are taught?
+A: English, Hindi, and French.
+
+Q: Are exams conducted regularly?
+A: Yes, exams are conducted each term.
+
+Q: What is the school phone number?
+A: The number is +91-20-12345678.
+
+Q: Are there science labs?
+A: Yes, physics, chemistry, and biology labs.
+
+Q: What is the school email?
+A: info@greenschool.edu.in
+
+Q: Are there art classes?
+A: Yes, art classes are available.
+
+Q: Does the school have a music program?
+A: Yes, music is taught from grade 1.
+
+Q: What is the school website?
+A: www.greenschool.edu.in
+
+Q: Are there computer classes?
+A: Yes, from grade 1 onwards.
+
+Q: Does the school have a debate club?
+A: Yes, a debate club is available.
+
+Q: Are field trips organized?
+A: Yes, several trips per year.
+
+Q: Is the school co-educational?
+A: Yes, boys and girls are admitted.
+
+Q: Is homework assigned daily?
+A: Yes, homework is given daily.
+
+Q: Are online classes available?
+A: Yes, during emergencies online classes are held.
+
+Q: Is there a principal's office?
+A: Yes, located on the first floor.
+
+Q: Are there counseling services?
+A: Yes, counseling is available for students.
+
+Q: What is the school motto?
+A: "Knowledge, Integrity, Excellence."
+
+Q: Are annual exams conducted?
+A: Yes, at the end of each academic year.
+
+Q: Are mid-term exams conducted?
+A: Yes, in the middle of each term.
+
+Q: Are parent workshops organized?
+A: Yes, twice a year.
+
+Q: Are there science competitions?
+A: Yes, inter-school competitions are held.
+
+Q: Does the school celebrate national holidays?
+A: Yes, with events and programs.
+
+Q: Are there summer camps?
+A: Yes, summer camps are organized every year.
+
+Q: Is there a student council?
+A: Yes, elected by students.
+
+Q: Are there yoga classes?
+A: Yes, yoga is taught weekly.
+
+Q: Are there drama classes?
+A: Yes, drama is part of co-curricular activities.
+
+Q: Are there annual sports meets?
+A: Yes, every December.
+
+Q: Are school buses safe?
+A: Yes, all buses have trained drivers.
+
+Q: Are there parent-teacher conferences?
+A: Yes, twice a year.
+
+Q: Is there a computer club?
+A: Yes, students can join the computer club.
+
+Q: Are there spelling competitions?
+A: Yes, spelling bees are organized yearly.
+
+Q: Are there school uniforms?
+A: Yes, uniforms are mandatory for all students.
+
+Q: Are snacks available in the cafeteria?
+A: Yes, healthy snacks are available.
+
+Q: Does the school have Wi-Fi?
+A: Yes, Wi-Fi is available in labs and library.
+
+Q: Are science fairs organized?
+A: Yes, annually.
+
+Q: Are there inter-school competitions?
+A: Yes, for sports and academics.
+
+Q: Are arts and crafts classes available?
+A: Yes, from grade 1.
+
+Q: Is there a school newsletter?
+A: Yes, released monthly.
+
+Q: Are there leadership programs?
+A: Yes, for senior students.
+
+Q: Are parent volunteers allowed?
+A: Yes, for events and activities.
+
+Q: Are computer exams held?
+A: Yes, practical and theory exams.
+
+Q: Are there robotics classes?
+A: Yes, from grade 6.
+
+Q: Are there environmental clubs?
+A: Yes, students participate in eco-activities.
+
+Q: Are there drama competitions?
+A: Yes, annually.
+
+Q: Are there spelling competitions?
+A: Yes, school and inter-school.
+
+Q: Is swimming taught?
+A: Yes, in summer months.
+
+Q: Are there dance classes?
+A: Yes, for all grades.
+
+Q: Are career guidance sessions held?
+A: Yes, for high school students.
+
+Q: Are there art exhibitions?
+A: Yes, yearly.
+
+Q: Are there math competitions?
+A: Yes, intra-school and inter-school.
+
+Q: Is the library open daily?
+A: Yes, during school hours.
+
+Q: Are there student clubs?
+A: Yes, multiple clubs are available.
+
+Q: Are there guest lectures?
+A: Yes, on special topics.
+
+Q: Are there weekly tests?
+A: Yes, to track progress.
+
+Q: Are there PTA meetings?
+A: Yes, twice a year.
+
+Q: Are there student assemblies?
+A: Yes, every Monday.
+
+Q: Are there musical events?
+A: Yes, during annual day.
+
+Q: Is photography taught?
+A: Yes, in co-curricular classes.
+
+Q: Are science projects assigned?
+A: Yes, every term.
+
+Q: Are there math clubs?
+A: Yes, students can join math club.
+
+Q: Are cultural programs held?
+A: Yes, annually.
+
+Q: Are quizzes organized?
+A: Yes, weekly.
+
+Q: Are there language clubs?
+A: Yes, English and Hindi clubs exist.
+
+Q: Are there debate competitions?
+A: Yes, for senior students.
+
+Q: Are student awards given?
+A: Yes, at annual day.
+
+Q: Are there health check-ups?
+A: Yes, yearly.
+
+Q: Are books available in the library?
+A: Yes, thousands of books.
+
+Q: Are journals available?
+A: Yes, academic journals are available.
+
+Q: Are sports trophies displayed?
+A: Yes, in the trophy cabinet.
+
+Q: Are students taught ethics?
+A: Yes, moral education is included.
+
+Q: Are quizzes part of academics?
+A: Yes, weekly.
+
+Q: Are English competitions held?
+A: Yes, for speaking and writing.
+
+Q: Are there math olympiads?
+A: Yes, inter-school.
+
+Q: Are students encouraged to participate in competitions?
+A: Yes, always.
+
+Q: Are there science labs?
+A: Yes, physics, chemistry, biology labs.
+
+Q: Are labs well-equipped?
+A: Yes, modern equipment.
+
+Q: Are experiments safe?
+A: Yes, safety is ensured.
+
+Q: Are there lab assistants?
+A: Yes, for practicals.
+
+Q: Are teachers trained?
+A: Yes, all are certified.
+
+Q: Are teachers available after school?
+A: Yes, for extra help.
+
+Q: Are there parent-teacher interactions?
+A: Yes, meetings are scheduled.
+
+Q: Are cultural trips organized?
+A: Yes, yearly.
+
+Q: Are history classes taught?
+A: Yes, as part of curriculum.
+
+Q: Are geography classes taught?
+A: Yes, as part of curriculum.
+
+Q: Are field trips educational?
+A: Yes, for experiential learning.
+
+Q: Are students assessed regularly?
+A: Yes, tests and exams.
+
+Q: Are attendance records maintained?
+A: Yes, daily.
+
+Q: Are students graded?
+A: Yes, based on performance.
+
+Q: Are report cards given?
+A: Yes, after each term.
+
+Q: Are students encouraged to read?
+A: Yes, reading is promoted.
+
+Q: Are foreign languages taught?
+A: Yes, French and Spanish.
+
+Q: Are computer competitions held?
+A: Yes, yearly.
+
+Q: Are students given assignments?
+A: Yes, daily.
+
+Q: Are projects part of academics?
+A: Yes, term-wise.
+
+Q: Are school rules strict?
+A: Yes, discipline is enforced.
+
+Q: Are fire drills conducted?
+A: Yes, twice a year.
+
+Q: Are safety measures in place?
+A: Yes, CCTV and guards.
+
+Q: Are labs monitored?
+A: Yes, by staff.
+
+Q: Are students encouraged in arts?
+A: Yes, co-curricular focus.
+
+Q: Are students encouraged in sports?
+A: Yes, sports day and tournaments.
+
+Q: Are morning assemblies held?
+A: Yes, every day.
+
+Q: Are morning prayers conducted?
+A: Yes, for all students.
+
+Q: Are students taught teamwork?
+A: Yes, through group activities.
+
+Q: Are students taught leadership?
+A: Yes, via clubs and activities.
+
+Q: Are students taught communication skills?
+A: Yes, through presentations.
+
+Q: Are students encouraged in public speaking?
+A: Yes, via debates and activities.
+
+Q: Are students taught creativity?
+A: Yes, via art and music.
+
+Q: Are students encouraged in research?
+A: Yes, science projects are assigned.
+
+Q: Are students taught ethics?
+A: Yes, moral education is included.
+
+Q: Are students given mentorship?
+A: Yes, for guidance.
+
+Q: Are students taught responsibility?
+A: Yes, via assigned tasks.
+
+Q: Are students encouraged in volunteering?
+A: Yes, community service is included.
+
+Q: Are students taught coding?
+A: Yes, computer classes include coding.
+
+Q: Are students encouraged to innovate?
+A: Yes, through projects.
+
+Q: Are students motivated regularly?
+A: Yes, via awards and recognition.
+
+Q: Are students assessed fairly?
+A: Yes, based on performance.
+
+Q: Are students given leadership roles?
+A: Yes, via clubs and activities.
+
+Q: Are students encouraged to participate in events?
+A: Yes, in school and inter-school.
+
+Q: Are students encouraged to participate in events?
+A: Yes, in school and inter-school.
